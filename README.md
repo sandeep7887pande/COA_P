@@ -1,3 +1,4 @@
+
 🚀 COA PROJECT SIMULATOR
 
 An Interactive Simulator for Visualizing Computer Architecture Algorithms
@@ -68,3 +69,5 @@ Open the coa_core_sim.html file in any modern web browser.
 That's it. There is no step 3.
 
 Made with ❤️ by Team AAG
+
+# COA_P
